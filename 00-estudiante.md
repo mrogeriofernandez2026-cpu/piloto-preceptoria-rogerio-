@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Carrera:** Tecnicatura Superior en Preceptoría
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:** **rogerio fernandez maricel** 
+- **Carrera:** **Tecnicatura Superior en Preceptoría**
+- **Cohorte / turno:** **2025/mañana** 
+- **Fecha:** **10/12/2026** 
