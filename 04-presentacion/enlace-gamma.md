@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/Trayectorias-escolares-y-alerta-temprana-j8dxldkdbhawc6e
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
